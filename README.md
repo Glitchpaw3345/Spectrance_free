@@ -1,7 +1,3 @@
-RecRecall is a 2018 RecRoom Revival
+this is the real Spectrance i bought from the meta store
 
-made by @Phan1asm | 
-co-owner @Glitchpaw
-
-only avalable on Meta Quest
-the APK is trusted by the Team :3
+i refunded the game to get the apk for yall to get the game for free
