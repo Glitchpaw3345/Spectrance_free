@@ -1,1 +1,2 @@
-
+this is the real spectrance apk
+i just deleted it cuz it got boring...
